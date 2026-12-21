@@ -7,7 +7,7 @@ pub enum Error {
     #[error("nix error: {0}")]
     Nix(#[from] nix::Error),
     #[error("yaml load error: {0}")]
-    Yaml(#[from] serde_yaml::Error),
+    Yaml(#[from] yaml_serde::Error),
     #[error("unsuported device configuration")]
     DeviceConfigUnsupported,
     #[error("invalid device configuration value")]

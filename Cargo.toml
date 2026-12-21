@@ -15,7 +15,7 @@ input = "0.9.1"
 log = "0.4.29"
 nix = { version = "0.31.2", features = ["fs", "ioctl", "poll"] }
 serde = { version = "1.0.144", features = ["derive"] }
-serde_yaml = "0.9.10"
+yaml_serde = "0.10.7"
 thiserror = "2.0.18"
 
 [dev-dependencies]
